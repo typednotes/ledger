@@ -286,5 +286,5 @@ Licensed under the [Apache License, Version 2.0](https://github.com/typednotes/l
 
 ## Native build
 
-Ledger 0.3.13 uses Linen 5.4.0. Lake links the PostgreSQL bridge through
+Ledger 0.3.14 uses Linen 6.0.0. Lake links the PostgreSQL bridge through
 Linen’s imports. The container carries the bridge at its recorded build path.
