@@ -2,12 +2,12 @@ import Lake
 open Lake DSL
 
 package ledger where
-  version := v!"0.3.14"
+  version := v!"0.3.15"
 
 -- `linen` is a public repo, so the plain `https://` URL resolves with no
 -- credentials — unlike `git@github.com:...`, which git treats as an SSH
 -- URL and always tries to authenticate, public repo or not.
-require linen from git "https://github.com/typednotes/linen.git" @ "15d2922b96e9538a74a0f8d18e03d5a8b03a7841"
+require linen from git "https://github.com/typednotes/linen.git" @ "6529956db08f4c0d43e92b03dad3fee27d947791"
 
 @[default_target]
 lean_lib Ledger
