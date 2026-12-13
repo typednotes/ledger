@@ -18,7 +18,7 @@ jobs:
         run: bash ci/test-require-main-ci.sh
       # linen's native build dependencies, from linen's own list at the
       # version ledger requires.
-      - uses: typednotes/linen/.github/actions/setup-native-deps@15d2922b96e9538a74a0f8d18e03d5a8b03a7841
+      - uses: typednotes/linen/.github/actions/setup-native-deps@6529956db08f4c0d43e92b03dad3fee27d947791
         with:
           keyring: false
       - uses: leanprover/lean-action@v1
