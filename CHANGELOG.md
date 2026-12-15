@@ -7,6 +7,10 @@ Releases before 0.3.8 are described in their git tags and in `docs/release-*.md`
 
 ## [Unreleased]
 
+### Added
+
+- Root `run.sh` menu and `run.toml` defaults for building and testing Ledger.
+
 ## [0.3.15] — 2026-12-14
 
 ### Changed

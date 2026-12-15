@@ -1,0 +1,13 @@
+# Project tasks. Use single-line literal strings. Inline comments appear in help.
+[build]
+default = 'binary'
+binary = 'lake build ledger' # Build the ledger executable.
+library = 'lake build --wfail' # Build the Lean library with warnings as errors.
+
+[test]
+default = 'lean'
+lean = 'lake build LedgerTests' # Elaborate the Lean regression tests.
+release-gate = 'bash ci/test-require-main-ci.sh' # Offline release gate regressions.
+
+[examples]
+unavailable = 'No standalone example is checked in. See README.md for running the service against PostgreSQL.'
