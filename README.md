@@ -159,6 +159,9 @@ considered started until something does, and it is deployed with
 
 ## Quick start
 
+Use `./run.sh` for the project task menu or `./run.sh --help` for commands
+and defaults from [`run.toml`](run.toml).
+
 ### Build
 
 ```sh
